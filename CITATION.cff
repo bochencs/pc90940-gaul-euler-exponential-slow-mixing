@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Exponentially Slow Mixing of Euler-Maruyama GAUL on Smooth Strongly Convex Potentials (PC-90940)"
+message: "If you use this work, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: "University of Hong Kong"
+repository-code: "https://github.com/bochencs/pc90940-gaul-euler-exponential-slow-mixing"
+license: MIT
+date-released: "2026-12-26"
